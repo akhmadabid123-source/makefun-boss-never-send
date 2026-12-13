@@ -10,6 +10,9 @@
 // against 38 pages is the measured proof he never read it, and the
 // resignation hidden on page two in 6-point font is the consequence
 // no cautious complaint would dare. Exit interview lands last.
+// Revision pass: kept the eleven-second proof and the page-two
+// resignation; tightened nothing in the line itself, because the
+// dated-today detail is what makes the threat feel already filed.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
