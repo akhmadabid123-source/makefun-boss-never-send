@@ -20,6 +20,7 @@ import { join } from "node:path";
 const ENTRY =
   "You replied 'Perfect, thanks!' eleven seconds after I sent the 38-page report, so from now on page two is my resignation letter, dated today, in 6-point font \u2014 see you at my exit interview.";
 
+// Guard rails: one line, inside the 1-200 character gate.
 function render(entry: string): string {
   if (entry.includes("\n")) throw new Error("entry must be a single line");
   if (entry.length < 1 || entry.length > 200) {
